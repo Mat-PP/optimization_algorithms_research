@@ -1,0 +1,7 @@
+instance,algorithm,seed,time_limit_s,elapsed_s,stop_reason,iterations,generations,feasible,cost,reference_cost,gap_pct,solution_path
+A-n32-k5,aco_classic,1,1.0,1.000268,time_limit,136,,True,849,784,8.290816,A-n32-k5/aco_classic/seed_1/solution.sol
+A-n32-k5,aco_classic,2,1.0,1.000227,time_limit,163,,True,876,784,11.734694,A-n32-k5/aco_classic/seed_2/solution.sol
+A-n32-k5,aco_classic,3,1.0,1.000119,time_limit,165,,True,884,784,12.755102,A-n32-k5/aco_classic/seed_3/solution.sol
+A-n32-k5,ga_classic,1,1.0,1.000077,time_limit,,357,True,875,784,11.607143,A-n32-k5/ga_classic/seed_1/solution.sol
+A-n32-k5,ga_classic,2,1.0,1.000156,time_limit,,323,True,989,784,26.147959,A-n32-k5/ga_classic/seed_2/solution.sol
+A-n32-k5,ga_classic,3,1.0,1.000036,time_limit,,280,True,952,784,21.428571,A-n32-k5/ga_classic/seed_3/solution.sol

@@ -1,0 +1,22 @@
+{
+  "instances": [
+    "datasets/cvrplib/X/X-n143-k7.vrp"
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "time_limit_s": 20.0,
+  "algorithms": {
+    "aco_modified": {
+      "ants": 30,
+      "alpha": 1.0,
+      "beta": 2.0,
+      "evaporation": 0.2
+    }
+  },
+  "route_counts": {
+    "X-n143-k7": null
+  }
+}

@@ -1,0 +1,3 @@
+instance,algorithm,seed,time_limit_s,elapsed_s,stop_reason,iterations,generations,feasible,cost,reference_cost,gap_pct,solution_path
+X-n143-k7,aco_classic,1,60.0,60.000908,time_limit,491,,True,21398,15700,36.292994,X-n143-k7/aco_classic/seed_1/solution.sol
+X-n143-k7,ga_classic,1,60.0,60.001391,time_limit,,1067,True,30752,15700,95.872611,X-n143-k7/ga_classic/seed_1/solution.sol

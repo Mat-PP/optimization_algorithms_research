@@ -1,0 +1,23 @@
+{
+  "instances": [
+    "datasets/cvrplib/X/X-n143-k7.vrp"
+  ],
+  "seeds": [
+    1
+  ],
+  "time_limit_s": 20.0,
+  "algorithms": {
+    "aco_classic": {
+      "ants": 30,
+      "alpha": 1.0,
+      "beta": 2.0,
+      "evaporation": 0.2
+    },
+    "ga_classic": {
+      "population_size": 30,
+      "tournament_size": 3,
+      "crossover_rate": 0.9,
+      "mutation_rate": 0.2
+    }
+  }
+}

@@ -1,0 +1,4 @@
+instance,algorithm,seed,time_limit_s,elapsed_s,stop_reason,iterations,generations,feasible,cost,reference_cost,gap_pct,solution_path
+X-n143-k7,ga_classic,1,20.0,20.00046792899957,time_limit,,984,True,33420,15700,112.86624203821655,X-n143-k7/ga_classic/seed_1/solution.sol
+X-n143-k7,ga_classic,2,20.0,20.000379553999664,time_limit,,1052,True,34999,15700,122.92356687898089,X-n143-k7/ga_classic/seed_2/solution.sol
+X-n143-k7,ga_classic,3,20.0,20.000340086000506,time_limit,,1144,True,33166,15700,111.2484076433121,X-n143-k7/ga_classic/seed_3/solution.sol
